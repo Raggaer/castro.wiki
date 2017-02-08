@@ -1,3 +1,12 @@
 # Castro - Open Tibia automatic account creator
 
-* Compiling
+* [Compiling](https://github.com/Raggaer/castro/wiki/Compiling)
+* [Custom pages](https://github.com/Raggaer/castro/wiki/Pages)
+* [Widgets](https://github.com/Raggaer/castro/wiki/Widgets)
+
+### Scripting
+
+This is the complete list of the available lua metatables
+
+* [Crypto](https://github.com/Raggaer/castro/wiki/Metatable:Crypto)
+* [Database](https://github.com/Raggaer/castro/wiki/Metatable:db)
