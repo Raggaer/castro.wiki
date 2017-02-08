@@ -3,6 +3,8 @@
 Provides access to the server database
 
 * [db:singleQuery(query, args, cache)](#singleQuery)
+* [db:query(query, args, cache)](#query)
+* [db:execute(query)](#execute)
 
 # singleQuery
 
