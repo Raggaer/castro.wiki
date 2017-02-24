@@ -11,3 +11,4 @@ This is the complete list of the available lua metatables
 * [Crypto](https://github.com/Raggaer/castro/wiki/Metatable:crypto)
 * [Database](https://github.com/Raggaer/castro/wiki/Metatable:db)
 * [Cache](https://github.com/Raggaer/castro/wiki/Metatable:cache)
+* [Time](https://github.com/Raggaer/castro/wiki/Metatable:time)
