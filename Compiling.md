@@ -1,6 +1,6 @@
 # Compiling castro
 
-Building castro from source is a very easy process.
+Building castro from source is a very easy process. Binaries for each commit are available from appveyor
 
 ### Installing Go
 
@@ -12,4 +12,4 @@ You can run `go get github.com/raggaer/castro` to get the latest commit. However
 
 ### Building
 
-You can either run `go build github.com/raggaer/castro` or use `goxc` for cross-compiling
+You need to run `go build github.com/raggaer/castro`
