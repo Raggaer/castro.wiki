@@ -3,6 +3,7 @@
 Helper functions to work with time values
 
 - [time:parseUnix(timestamp)](#parseUnix)
+- [time:parseDuration(durationString)](#parseDuration)
 
 # parseUnix
 
@@ -29,4 +30,15 @@ parsed.Minute = 08
 parsed.Second = 30
 parsed.Result = Fri Feb 24 23:08:30
 ]]--
+```
+
+# parseDuration
+
+Parses the given duration string and returns the duration seconds.
+
+Duration strings can contain `s,m,h,x,d,y` for example `1h35m`
+
+```lua
+local seconds = time:parseDuration("1h")
+-- seconds = 3600
 ```
