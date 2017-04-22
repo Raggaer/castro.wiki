@@ -3,7 +3,7 @@
 Provides access environment variables
 
 - [env:set(key, value)](#set)
-- [env:get()](#get)
+- [env:get(key)](#get)
 
 # set
 
