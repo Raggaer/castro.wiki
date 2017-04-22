@@ -12,3 +12,4 @@ This is the complete list of the available lua metatables
 * [Database](https://github.com/Raggaer/castro/wiki/Metatable:db)
 * [Cache](https://github.com/Raggaer/castro/wiki/Metatable:cache)
 * [Time](https://github.com/Raggaer/castro/wiki/Metatable:time)
+* [Env](https://github.com/Raggaer/castro/wiki/Metatable:env)
