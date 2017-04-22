@@ -4,6 +4,7 @@ Helper functions to work with time values
 
 - [time:parseUnix(timestamp)](#parseUnix)
 - [time:parseDuration(durationString)](#parseDuration)
+- [time:parseDate(dateString, dateLayout)](#parseDate)
 
 # parseUnix
 
@@ -41,4 +42,12 @@ Duration strings can contain `s,m,h,x,d,y` for example `1h35m`
 ```lua
 local seconds = time:parseDuration("1h")
 -- seconds = 3600
+```
+
+# parseDate
+
+Parses the given date string and return the unix timestamp
+
+```lua
+local seconds = time:parseDate("
 ```
