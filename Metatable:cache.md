@@ -3,7 +3,7 @@
 Provides access to the application cache object
 
 - [cache:set(key, value, duration)](#set)
-- [cache:get()](#set)
+- [cache:get()](#get)
 
 # set
 
